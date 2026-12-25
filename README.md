@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello world, I'm TurboCosmic35 📚
 
-<!--
-**TurboCosmic35/TurboCosmic35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer who loves fantasy books
 
-Here are some ideas to get you started:
+- APIs
+- testing
+- CLI design
+- Big on guitar
+- Will happily debate editor themes
+- 📍 Based in Espoo Finland
+- 🎯 Interested in APIs and testing
+- 💬 Ask me about Linux
+- 🧪 Exploring side projects
+- 📚 Learning PHP and Scala
+- 🔨 Building a home lab setup
+- Go & PostgreSQL, C & Linux, Python, Go & Rust, OCaml, Elixir, Java
+- Native Indonesian, learning Arabic
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Feel free to reach out if something here resonates._
